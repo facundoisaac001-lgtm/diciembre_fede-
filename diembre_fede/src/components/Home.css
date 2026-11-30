@@ -1,0 +1,110 @@
+.home-contenedor {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: sans-serif;
+}
+
+.home-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 16px;
+  border-bottom: 2px solid #e5e7eb;
+  margin-bottom: 20px;
+}
+
+.home-header h1 {
+  margin: 0;
+  font-size: 24px;
+  color: #111827;
+}
+
+.home-usuario {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.btn-salir {
+  padding: 8px 14px;
+  background-color: #ef4444;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn-salir:hover {
+  background-color: #dc2626;
+}
+
+.home-buscador {
+  margin-bottom: 24px;
+}
+
+.home-buscador input {
+  width: 100%;
+  max-width: 350px;
+  padding: 10px 14px;
+  border: 2px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 15px;
+  outline: none;
+}
+
+.home-buscador input:focus {
+  border-color: #2563eb;
+}
+
+.juegos-grilla {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.juego-card {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: column;
+}
+
+.juego-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.juego-info {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.juego-info h3 {
+  margin: 0;
+  font-size: 18px;
+  color: #111827;
+}
+
+.badge {
+  align-self: flex-start;
+  background-color: #dbeafe;
+  color: #1e40af;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.precio {
+  font-weight: bold;
+  color: #059669;
+  margin: 4px 0 0 0;
+}

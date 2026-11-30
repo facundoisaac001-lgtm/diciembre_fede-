@@ -1,0 +1,89 @@
+/* 1. Centrado en toda la pantalla */
+.login-pantalla {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f3f4f6;
+  font-family: sans-serif;
+}
+
+/* Caja con los campos uno debajo del otro */
+.login-caja {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  background-color: #ffffff;
+  padding: 32px;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  max-width: 340px;
+}
+
+.login-caja h2 {
+  margin: 0;
+  text-align: center;
+  color: #111827;
+}
+
+/* Grupo de label + input en columna */
+.login-campo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.login-campo label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #374151;
+}
+
+/* 2. Inputs con padding, borde y :focus notorio */
+.login-campo input {
+  padding: 10px 12px;
+  border: 2px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.login-campo input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.25);
+}
+
+/* Botón estilizado */
+.login-boton {
+  padding: 11px;
+  background-color: #2563eb;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.login-boton:hover {
+  background-color: #1d4ed8;
+}
+
+.login-boton:focus {
+  outline: 3px solid rgba(37, 99, 235, 0.4);
+}
+
+/* 3. Mensaje de error distinguible */
+.login-error {
+  margin: 0;
+  padding: 8px 10px;
+  background-color: #fee2e2;
+  color: #b91c1c;
+  border: 1px solid #fca5a5;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 600;
+}
