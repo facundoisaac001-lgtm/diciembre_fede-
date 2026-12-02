@@ -1,147 +1,181 @@
-/* --- Contenedor Principal --- */
 .home-contenedor {
-  max-width: 1200px;
+  max-width: 1100px;
   margin: 0 auto;
   padding: 20px;
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-family: system-ui, -apple-system, sans-serif;
 }
 
-/* --- 1. Header con Flexbox (space-between) --- */
-.home-header {
+/* Header oscuro como el que tenías antes */
+.header {
+  background-color: #1a1b26;
+  color: white;
+  padding: 16px 24px;
+  border-radius: 12px;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background-color: #1e1e2f;
-  color: white;
-  padding: 15px 25px;
-  border-radius: 10px;
-  margin-bottom: 25px;
-  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
 }
 
-.home-header h1 {
+.header h2 {
   margin: 0;
   font-size: 1.5rem;
 }
 
-.home-usuario {
+.user-section {
   display: flex;
   align-items: center;
   gap: 15px;
 }
 
-.btn-salir {
-  background-color: #e74c3c;
+.user-section button {
+  background-color: #e63946;
   color: white;
   border: none;
-  padding: 8px 15px;
-  border-radius: 5px;
+  padding: 8px 16px;
+  border-radius: 6px;
   cursor: pointer;
   font-weight: bold;
   transition: background 0.2s;
 }
 
-.btn-salir:hover {
-  background-color: #c0392b;
+.user-section button:hover {
+  background-color: #c1121f;
 }
 
-/* --- Buscador --- */
-.home-buscador {
-  margin-bottom: 25px;
+/* Banner de destacado */
+.destacado-banner {
+  background-color: #f0f4f8;
+  border-left: 4px solid #3b82f6;
+  padding: 10px 16px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  font-weight: 500;
+  color: #1e293b;
+}
+
+/* Contenedor de filtros (Buscar y Género separados y prolijos) */
+.filtros-container {
   display: flex;
   justify-content: center;
+  gap: 20px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
 }
 
-.home-buscador input {
-  width: 100%;
-  max-width: 500px;
-  padding: 12px 20px;
-  font-size: 1rem;
-  border: 2px solid #ddd;
-  border-radius: 25px;
+.filtros-container label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.filtros-container input,
+.filtros-container select {
+  padding: 8px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 0.95rem;
   outline: none;
-  transition: border-color 0.2s;
 }
 
-.home-buscador input:focus {
-  border-color: #3498db;
+.filtros-container input:focus,
+.filtros-container select:focus {
+  border-color: #3b82f6;
 }
 
-/* --- 2. Grilla con CSS Grid --- */
+/* Contador y avisos */
+.mostrando-texto {
+  text-align: center;
+  color: #64748b;
+  font-size: 0.9rem;
+  margin-bottom: 10px;
+}
+
+.avisos-container {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.aviso {
+  background-color: #fef3c7;
+  color: #92400e;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+/* Grilla y tarjetas */
 .juegos-grilla {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
   gap: 20px;
 }
 
-/* --- 3. Box Model: Tarjetas con padding, bordes y sombras --- */
 .juego-card {
   background-color: #ffffff;
-  border: 1px solid #e1e1e1;
+  border: 1px solid #e2e8f0;
   border-radius: 12px;
   padding: 20px;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
   display: flex;
   flex-direction: column;
   align-items: center;
   text-align: center;
-  transition: transform 0.2s, box-shadow 0.2s;
+  transition: transform 0.2s;
 }
 
 .juego-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.12);
+  transform: translateY(-4px);
 }
 
-.juego-icono-container {
-  font-size: 3rem;
+.tarjeta-icono {
+  font-size: 2.5rem;
   margin-bottom: 10px;
 }
 
-.juego-info h3 {
-  margin: 10px 0 5px 0;
-  color: #333;
+.juego-card h3 {
+  margin: 0 0 8px 0;
+  color: #0f172a;
 }
 
-.badge {
-  display: inline-block;
-  background-color: #ecf0f1;
-  padding: 4px 10px;
-  border-radius: 15px;
+.tarjeta-genero {
+  background-color: #f1f5f9;
+  color: #475569;
+  padding: 4px 12px;
+  border-radius: 20px;
   font-size: 0.85rem;
-  color: #555;
-  margin-bottom: 10px;
+  margin-bottom: 12px;
 }
 
-/* --- 4. Estilos condicionales para la etiqueta Stock / Sin stock --- */
+.juego-card p {
+  margin: 4px 0;
+  color: #475569;
+  font-size: 0.95rem;
+}
+
+/* Etiquetas de Stock */
 .badge-stock {
+  margin-top: 12px;
+  background-color: #dcfce7;
+  color: #166534;
+  padding: 6px 14px;
+  border-radius: 8px;
   font-weight: bold;
-  padding: 6px 12px;
-  border-radius: 6px;
-  font-size: 0.9rem;
-  margin-top: 10px;
-  display: inline-block;
+  font-size: 0.85rem;
 }
 
-.badge-stock.disponible {
-  background-color: #d4edda;
-  color: #155724;
-}
-
-/* Resalta fuertemente cuando no hay stock como pide la consigna */
-.badge-stock.sin-stock {
-  background-color: #f8d7da;
-  color: #721c24;
-  border: 1px dashed #f5c6cb;
-}
-
-.estado-mensaje, .estado-error {
-  text-align: center;
-  font-size: 1.2rem;
-  margin-top: 40px;
-  color: #666;
-}
-
-.estado-error {
-  color: #c0392b;
+.badge-sin-stock {
+  margin-top: 12px;
+  background-color: #fee2e2;
+  color: #991b1b;
+  padding: 6px 14px;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 0.85rem;
 }
